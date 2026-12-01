@@ -1,0 +1,15 @@
+# FnGuide 원본과 가공 데이터는 재배포 금지 → 저장소에 올리지 않는다
+한국데이터/
+가공데이터/
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.feather
+
+# 파이썬·편집기
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.claude/
